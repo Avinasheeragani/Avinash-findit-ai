@@ -1,0 +1,6 @@
+{
+  "name": "FindIt AI — The Lost & Found Detective",
+  "description": "AI-powered Lost & Found platform featuring visual recognition, explainable weighted matching, six autonomous investigation agents, and secure ownership verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
